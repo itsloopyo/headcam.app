@@ -1,0 +1,18 @@
+Package: headcam-usb
+Architecture: amd64
+Version: 1.0.9
+Priority: optional
+Section: utils
+Maintainer: itsloopyo <itsloopyo@users.noreply.github.com>
+Installed-Size: 1000
+Depends: libc6 (>= 2.34), libgcc-s1, usbmuxd
+Filename: pool/headcam-usb_1.0.9_amd64.deb
+Size: 558132
+MD5sum: 20816c1ffa9116ff5eafbb0436f496c7
+SHA1: 1065052889884bd128f3b939ef722c85e62c619f
+SHA256: 884d43a2921dddb97d750aedcca0f1b32cf6cbd6e80c17f5dca8e234d622bf44
+SHA512: 60613eb87e02e3b1560b7ad3808eb37d8fd9d4b0d8a5c51c434d98d7258f04b420824be60f16ab7ff32f64618ffd57ba74badefac599d9bffe7ea9d0ee1bb745
+Homepage: https://headcam.app
+Description: Connects Headcam on an iPhone to this computer over USB
+ Forwards Headcam's video and head tracking from an iPhone over USB to local UDP.
+

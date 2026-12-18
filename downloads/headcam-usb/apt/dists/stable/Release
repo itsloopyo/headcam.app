@@ -1,0 +1,19 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Fri, 18 Dec 2026 17:28:54 +0000
+Label: headcam-usb
+Origin: headcam-usb
+Suite: stable
+MD5Sum:
+ 19222042622f39e9cdb04b84ae015a09              751 main/binary-amd64/Packages
+ efbdc12419de9bc715ce90c13ed60429              532 main/binary-amd64/Packages.gz
+SHA1:
+ 9c5bf7c9554d96e8c4942c040603a8c22ebb2626              751 main/binary-amd64/Packages
+ f886f7c02abad1ccd774dfe4d8f5be54d6ac503d              532 main/binary-amd64/Packages.gz
+SHA256:
+ fe28d4c42d453ee7f6539609c0b73d1cf20c2087cad0680e5b447d81ed88ac60              751 main/binary-amd64/Packages
+ 722525042152d50e482cb448c0819d68cdf984b704e9d841c655823e6b70abff              532 main/binary-amd64/Packages.gz
+SHA512:
+ 3599e848d32cfd78260f388f6deb9182c75334719d5409a70760992d1a72e6913a048d5a3952fdd8429c6d38239cdba2ec1dae9208d037e4ce22204802fa9190              751 main/binary-amd64/Packages
+ 536d5655bc8170d266d6c1b8383fa6e84af4864de4d36c25330ef0fa160ad99295976e43e11c8137f94bfc417f7a195ee1ddfc1710e41da95ca9c0759fe08b9b              532 main/binary-amd64/Packages.gz
