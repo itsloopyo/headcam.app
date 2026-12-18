@@ -40,6 +40,20 @@ for platform in "${PLATFORMS[@]}"; do
     --clobber
 done
 
+for asset in headcam-usb-linux-amd64.deb headcam-usb-linux-x86_64.rpm; do
+  echo "Downloading ${asset}..."
+  gh release download "v${VERSION}" --repo "$REPO" --pattern "$asset" --dir "$DEST" --clobber
+done
+
+# The apt and dnf repositories that installed copies update from
+echo "Downloading the Linux repositories..."
+LINUX_REPO=$(mktemp -d)
+trap 'rm -rf "$LINUX_REPO"' EXIT
+gh release download "v${VERSION}" --repo "$REPO" --pattern headcam-usb-linux-repo.tar.gz --dir "$LINUX_REPO"
+tar -C "$LINUX_REPO" -xzf "$LINUX_REPO/headcam-usb-linux-repo.tar.gz" apt rpm
+rm -rf "${DEST:?}/apt" "${DEST:?}/rpm"
+mv "$LINUX_REPO/apt" "$LINUX_REPO/rpm" "$DEST/"
+
 echo "Assets downloaded to ${DEST}/"
 
 # Update version and links in index.html to point at local files
