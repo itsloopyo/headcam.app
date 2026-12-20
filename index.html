@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Headcam - iPhone &amp; Android head tracking for games and streaming</title>
   <meta name="description" content="Turn your iPhone or Android into a head tracker for games and a camera for OBS. Free to install on the App Store and Google Play. Nothing to wear.">
-  <meta name="theme-color" content="#1f4d3a">
+  <meta name="theme-color" content="#faf6eb">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Headcam">
   <meta property="og:url" content="https://headcam.app/">
@@ -20,9 +20,8 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
-  <link rel="preload" href="fonts/baloo2-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="stylesheet" href="css/style.css?v=5">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -46,122 +45,103 @@
 
 <header class="strip">
   <div class="strip-row">
-    <a href="#" class="brand"><img src="assets/images/app-icon.png" alt="" width="26" height="26">Headcam</a>
+    <a href="#" class="brand"><img src="assets/images/app-icon.png" alt="" width="44" height="44">Headcam</a>
     <nav aria-label="Primary">
-      <a href="#does">What it does</a>
+      <a href="#does">Demo</a>
       <a href="#setup">Setup</a>
-      <a href="#set" class="collect">Get the app</a>
+      <a href="#computer">PC downloads</a>
+      <a href="#set" class="collect">Get the app <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-width="2" fill="none"><path d="M8 1v11m-5-5 5 5 5-5M1 15h14"/></svg></a>
     </nav>
   </div>
 </header>
 
 <main id="main">
 
-  <section class="hero">
-    <div class="wrap">
-      <a class="release-note" href="https://play.google.com/store/apps/details?id=app.headcam.android">
-        <span class="release-label">Just launched</span>
-        <span>Headcam for Android is here.</span>
-        <span class="release-link">Get it on Google Play <span aria-hidden="true">&rarr;</span></span>
-      </a>
-    </div>
-    <div class="wrap hero-grid">
-      <div class="pcard main">
-        <span class="rule" aria-hidden="true"></span>
-        <div class="pin"><img src="assets/images/app-icon.png" alt="Headcam app icon" width="150" height="150"></div>
-        <h1>Move your head. The game follows.</h1>
-        <p class="lead">Lean round a corner. Glance at a mirror. Peek over the dash. Your phone tracks your head and moves the game camera with you. Nothing to buy, nothing to wear.</p>
-        <div class="btns">
-          <a class="btn store" href="https://apps.apple.com/us/app/headcam/id6759300260"><span>For iPhone</span>App Store</a>
-          <a class="btn alt store" href="https://play.google.com/store/apps/details?id=app.headcam.android"><span>For Android</span>Google Play</a>
-        </div>
-        <p class="fine">Free to install &middot; iPhone &amp; Android</p>
-        <div class="specs">
-          <div><b>6</b><span>ways to move</span></div>
-          <div><b>120</b><span>updates a second, max</span></div>
-          <div><b>0</b><span>things to buy</span></div>
-        </div>
+  <section class="wrap hero">
+    <div>
+      <h1>Head tracking<br><em>for PC games.</em></h1>
+      <p class="lead">Glance at your mirrors or lean around a corner. Headcam uses your phone’s front camera to move the view with you. It doubles as a camera for OBS.</p>
+      <div class="stores">
+        <a href="https://apps.apple.com/us/app/headcam/id6759300260">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 1c.1 2.6-2 5-4.7 5 .1-2.5 2-4.7 4.7-5ZM20.8 8a5.2 5.2 0 0 0 .7 9.3C20.6 20 18.6 23 17 23c-1.5 0-2.4-1-4.1-1s-2.9 1-4.1 1C6.4 23 3 17.5 3 12.8 3 8.9 5.6 6 9 6c1.6 0 3 1.1 4 1.1 1 0 2.6-1.2 4.2-1.2 1.5 0 2.8.7 3.6 2.1Z"/></svg>
+          <span><small>Download on the</small>App Store</span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=app.headcam.android">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M3 2.3v19.4l9.7-9.7ZM4 1.6l9.5 9.6 2.9-2.9Zm0 20.8 12.4-6.7-2.9-2.9ZM14.3 12l3.1 3.1 4.1-2.2q1.5-.9 0-1.8l-4.1-2.2Z"/></svg>
+          <span><small>Get it on</small>Google Play</span>
+        </a>
       </div>
+      <p class="fine">Free to install on iPhone and Android. Nothing to wear.</p>
+    </div>
+    <img src="img/tracking.svg" width="640" height="560" alt="">
+  </section>
 
+  <section class="film" id="does">
+    <div class="wrap comparison">
       <div>
-        <figure class="pcard wild">
-          <span class="rule" aria-hidden="true"></span>
-          <video class="demo" aria-label="iPhone and Android head tracking comparison" src="img/hero-compare.mp4" poster="img/hero-compare-poster.jpg" width="1280" height="720" autoplay muted loop playsinline controls preload="metadata"></video>
-          <figcaption>iPhone and Android tracking, side by side.</figcaption>
-        </figure>
-        <div class="wild-copy">
-          <p class="eyebrow">Head tracking + OBS camera</p>
-          <h2>Your phone is the tracker.</h2>
-          <p>Use Headcam with DCS, iRacing, MSFS and the hundreds of games OpenTrack supports, plus dozens more through free mods.</p>
-          <p>Streaming too? Send your phone's video and audio straight to OBS with the QuickFeed plugin.</p>
-          <a class="text-link" href="#setup">See how to get connected <span aria-hidden="true">&rarr;</span></a>
-        </div>
+        <h2>iPhone vs Android</h2>
+        <p>Watch the camera follow each turn and lean. The iPhone view is on the left and Android is on the right.</p>
+        <p>Headcam tracks all six degrees of freedom. It sends 60 updates a second by default, or up to 120.</p>
+        <a href="#setup">How to set it up</a>
+      </div>
+      <video class="demo" aria-label="iPhone and Android head tracking comparison" poster="img/hero-compare-poster.jpg" width="1280" height="720" autoplay muted loop playsinline controls preload="metadata">
+        <source src="img/hero-compare.mp4" type='video/mp4; codecs="avc1.640032"'>
+        <source src="img/hero-compare.webm" type="video/webm">
+      </video>
+    </div>
+  </section>
+
+  <section class="wrap guide" id="setup">
+    <h2>Setting up Headcam</h2>
+    <ol>
+      <li>
+        <h3>Position your phone</h3>
+        <p>Mount it on your monitor or prop it up on your desk with the front camera facing you. Headcam uses the Face ID camera on iPhone and our own tracking model on Android.</p>
+      </li>
+      <li>
+        <h3>Connect to your PC</h3>
+        <p>Put your phone and PC on the same WiFi network. On iPhone, you can also use a cable with the <a href="#usb">USB companion</a>.</p>
+      </li>
+      <li>
+        <h3>Set up your game</h3>
+        <p>For games with built-in head tracking, like DCS, iRacing and MSFS, use OpenTrack on your PC. You can also launch supported games with tracking on through <a href="https://lopari.app">Lopari</a>.</p>
+        <p>Movement starts at 1:1. Adjust each axis in Headcam or set custom curves in OpenTrack.</p>
+      </li>
+      <li>
+        <h3>Stream to OBS <span>(optional)</span></h3>
+        <p>Install <a href="#computer">QuickFeed</a> to send video and noise-cancelled audio to OBS. The green screen effect, background blur and face lighting come with the optional Pro upgrade.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="set">
+    <div class="wrap phones">
+      <div>
+        <h2>Get Headcam</h2>
+        <p>Free to install on Android and on iPhones with Face ID running iOS 18 or later.</p>
+      </div>
+      <div class="stores">
+        <a href="https://apps.apple.com/us/app/headcam/id6759300260">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 1c.1 2.6-2 5-4.7 5 .1-2.5 2-4.7 4.7-5ZM20.8 8a5.2 5.2 0 0 0 .7 9.3C20.6 20 18.6 23 17 23c-1.5 0-2.4-1-4.1-1s-2.9 1-4.1 1C6.4 23 3 17.5 3 12.8 3 8.9 5.6 6 9 6c1.6 0 3 1.1 4 1.1 1 0 2.6-1.2 4.2-1.2 1.5 0 2.8.7 3.6 2.1Z"/></svg>
+          <span><small>Download on the</small>App Store</span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=app.headcam.android">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M3 2.3v19.4l9.7-9.7ZM4 1.6l9.5 9.6 2.9-2.9Zm0 20.8 12.4-6.7-2.9-2.9ZM14.3 12l3.1 3.1 4.1-2.2q1.5-.9 0-1.8l-4.1-2.2Z"/></svg>
+          <span><small>Get it on</small>Google Play</span>
+        </a>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="does">
-    <div class="wrap">
-      <div class="backcard">
-        <h2>What it does</h2>
-        <div class="back-grid">
-          <div class="bl">
-            <i aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="#f3e9d2" stroke-width="1.6"><circle cx="7" cy="7" r="5"/><path d="M7 2v10M2 7h10"/></svg></i>
-            <div><h3>Turn, tilt and lean</h3><p>All six degrees of movement, from the <b>Face ID camera</b> on iPhone or <b>our own tracking model</b> on Android. Smoothed on the phone and sent at <b>60 updates a second</b> by default, or up to <b>120</b>.</p></div>
-          </div>
-          <div class="bl">
-            <i aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="#f3e9d2" stroke-width="1.6"><rect x="2" y="4" width="7" height="6" rx="1"/><path d="M9 6l3-2v6l-3-2"/></svg></i>
-            <div><h3>Streams to OBS, fast</h3><p>Video and noise-cancelled audio go straight into OBS through <b>QuickFeed</b>, our own plugin. A green screen effect without the green screen, background blur and face lighting come with the optional Pro upgrade.</p></div>
-          </div>
-          <div class="bl">
-            <i aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="#f3e9d2" stroke-width="1.6"><path d="M2 4h10M2 7h10M2 10h10"/><circle cx="5" cy="4" r="1.3" fill="#f3e9d2"/><circle cx="9" cy="7" r="1.3" fill="#f3e9d2"/><circle cx="6" cy="10" r="1.3" fill="#f3e9d2"/></svg></i>
-            <div><h3>Make the movement your own</h3><p>Headcam maps your head to the camera <b>1:1 by default</b> for small leans, glances and peeks. Turn up the sensitivity on any axis for a bigger movement in game, or use OpenTrack for custom curves.</p></div>
-          </div>
-          <div class="bl">
-            <i aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="#f3e9d2" stroke-width="1.6"><path d="M7 2l5 3v4l-5 3-5-3V5z"/></svg></i>
-            <div><h3>Games that never had it</h3><p>Free mods on <a href="https://github.com/itsloopyo" target="_blank" rel="noopener noreferrer">GitHub</a> and Nexus add head tracking to <b>dozens of games</b>, with more on the way. Easy in, easy out. <a href="https://lopari.app" target="_blank" rel="noopener noreferrer">Lopari</a> launches any of them in one click.</p></div>
-          </div>
-          <div class="bl">
-            <i aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="#f3e9d2" stroke-width="1.6"><rect x="3" y="6" width="8" height="6" rx="1"/><path d="M5 6V4a2 2 0 0 1 4 0v2"/></svg></i>
-            <div><h3>Nothing leaves your network</h3><p>No servers, no accounts, no analytics, no ads. Your face stays on the phone. The only things sent to your PC are six numbers describing where your head is, and your video if you choose to stream.</p></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section class="wrap" id="computer">
+    <div>
+      <h2>For your computer</h2>
+      <div class="extras">
 
-  <section class="sec" id="set">
-    <div class="wrap">
-      <h2>Pick your phone. Start here.</h2>
-      <p class="sub">Free to install on iPhone and Android.</p>
-      <div class="set-grid">
-
-        <div class="mini coral">
-          <div class="badge"><img src="assets/images/app-icon.png" alt="" width="64" height="64" loading="lazy"></div>
-          <h3>Headcam for iOS</h3>
-          <span class="ver">Out now</span>
-          <p class="desc">Head tracking and a camera for OBS. Requires an iPhone with Face ID and iOS 18 or later.</p>
-          <div class="go"><a href="https://apps.apple.com/us/app/headcam/id6759300260">App Store</a></div>
-        </div>
-
-        <div class="mini coral">
-          <div class="badge"><img src="assets/images/app-icon.png" alt="" width="64" height="64" loading="lazy"></div>
-          <h3>Headcam for Android</h3>
-          <span class="ver">Out now</span>
-          <p class="desc">Head tracking and a camera for OBS, using your phone's front camera. Now available on Google Play.</p>
-          <div class="go"><a href="https://play.google.com/store/apps/details?id=app.headcam.android">Google Play</a></div>
-        </div>
-
-      </div>
-      <h3 class="extras-heading">For your computer</h3>
-      <p class="sub">Add a camera to OBS, or connect your iPhone over USB.</p>
-      <div class="set-grid extras">
-
-        <div class="mini">
-          <div class="badge">QF</div>
+        <div class="download">
           <h3>QuickFeed OBS plugin</h3>
           <p class="ver">v1.3.1</p>
-          <p class="desc">Puts your phone's camera into OBS as a source, fast.</p>
+          <p class="desc">Add your phone as a video and audio source in OBS.</p>
           <div class="go" data-quickfeed-version="1.3.1">
             <a href="downloads/obs-plugin/quickfeed-windows.zip">Windows</a>
             <a href="downloads/obs-plugin/quickfeed-macos.zip">macOS</a>
@@ -169,11 +149,10 @@
           </div>
         </div>
 
-        <div class="mini">
-          <div class="badge">USB</div>
+        <div class="download" id="usb">
           <h3>USB companion</h3>
           <p class="ver">v1.0.9</p><!-- usb-version -->
-          <p class="desc">Optional, iPhone only. Plug in over USB to keep the phone charged and get a steadier connection than a busy WiFi network gives you.</p>
+          <p class="desc">A USB cable charges your iPhone and gives you a steadier connection when WiFi is busy. For iPhone only.</p>
           <div class="go" data-headcam-usb-version="1.0.9">
             <a href="downloads/headcam-usb/headcam-usb-windows.zip">Windows</a>
             <a href="downloads/headcam-usb/headcam-usb-linux-amd64.deb">Ubuntu / Debian</a>
@@ -198,32 +177,16 @@ unzip headcam-usb.zip
     </div>
   </section>
 
-  <section class="sec" id="setup">
-    <div class="wrap">
-      <h2>Getting set up</h2>
-      <p class="sub">Phone, connection, game. Add OBS whenever you're ready.</p>
-      <div class="steps-grid">
-        <div class="stp"><b>1</b><div><h3>Mount the phone</h3><p>Clip it to the monitor or prop it on the desk, front camera facing you.</p></div></div>
-        <div class="stp"><b>2</b><div><h3>Connect</h3><p>Same WiFi as your PC. On iPhone you can plug in over USB with the companion app instead.</p></div></div>
-        <div class="stp"><b>3</b><div><h3>Connect your game</h3><p>For games with built-in head tracking, use OpenTrack on your PC to receive Headcam's tracking data. You can also use <a href="https://lopari.app" target="_blank" rel="noopener noreferrer">Lopari</a> to launch supported games with tracking on.</p></div></div>
-      </div>
-      <div class="stp opt"><b>4</b><div><h3>Stream, if you want it</h3><p>Install the QuickFeed plugin and your phone shows up in OBS as a camera. Green screen effect, background blur and face lighting come with the optional Pro upgrade.</p></div></div>
+  <aside class="wrap notes">
+    <div>
+      <h3>More games</h3>
+      <p>Free mods on <a href="https://github.com/itsloopyo">GitHub</a> and Nexus add head tracking to dozens of games.</p>
     </div>
-  </section>
-
-  <section class="close">
-    <div class="wrap">
-      <div class="pcard">
-        <span class="rule" aria-hidden="true"></span>
-        <h2>You already own the hardware.</h2>
-        <div class="btns">
-          <a class="btn store" href="https://apps.apple.com/us/app/headcam/id6759300260"><span>For iPhone</span>App Store</a>
-          <a class="btn alt store" href="https://play.google.com/store/apps/details?id=app.headcam.android"><span>For Android</span>Google Play</a>
-        </div>
-        <p class="fine">Free &middot; No ads &middot; No account &middot; Nothing leaves your network</p>
-      </div>
+    <div>
+      <h3>Privacy</h3>
+      <p>No account, ads or analytics. Tracking stays on your network. Your PC receives six numbers describing your head position and rotation. Audio and video are sent only when you stream.</p>
     </div>
-  </section>
+  </aside>
 
 </main>
 
